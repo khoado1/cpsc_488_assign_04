@@ -77,4 +77,8 @@ gh repo create khoado1/cpsc_488_assign_04 \
   --remote=origin \
   --push
 
+#brew packages update
+brew update
+brew upgrade
+brew cleanup
 
