@@ -32,3 +32,5 @@ datasets/sample_news_dtm_test.csv
 datasets/sample_news_dtm_train.csv
 datasets/sample_news_tfidf_test.csv
 datasets/sample_news_tfidf_train.csv
+
+results/

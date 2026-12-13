@@ -9,7 +9,7 @@ import json
 import re
 import sys
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, NotRequired, TypedDict
 
 import numpy as np
 import pandas as pd
@@ -47,7 +47,7 @@ def parse_vector(raw_value: object) -> np.ndarray:
         return arr
 
     if not isinstance(raw_value, str):
-        return np.asarray([float(raw_value)], dtype=np.float32)
+        return np.asarray([raw_value], dtype=np.float32)
 
     text = raw_value.strip()
     if text == "" or text.lower() in {"nan", "none", "null", "[]"}:
@@ -91,11 +91,11 @@ def load_vectorized_dataset(path: str | Path, *, target_col: str = "IIS") -> pd.
     dataset = dataset.copy()
     dataset["symbol"] = dataset["symbol"].astype(str).str.strip().str.upper()
     dataset[target_col] = pd.to_numeric(dataset[target_col], errors="coerce")
-    if dataset[target_col].isna().any():
-        bad = int(dataset[target_col].isna().sum())
+    bad = int(np.count_nonzero(dataset[target_col].isna().to_numpy()))
+    if bad:
         raise ValueError(f"{path}: {bad} invalid/blank IIS values found")
     dataset["vector"] = dataset["news_vector"].map(parse_vector)
-    dataset = dataset[["date", "symbol", "vector", target_col]].copy()
+    dataset = dataset.loc[:, ["date", "symbol", "vector", target_col]].copy()
     if dataset.empty:
         raise ValueError(f"{path}: dataset is empty")
     return dataset
@@ -135,6 +135,15 @@ def predict_labels(model: nn.Module, X: np.ndarray) -> np.ndarray:
     return logits.argmax(dim=1).cpu().numpy()
 
 
+class ClassifierMetrics(TypedDict):
+    train_accuracy: float
+    test_accuracy: float
+    classes: np.ndarray
+    company_stats: pd.DataFrame
+    model: MLPClassifier
+    vectorizer: NotRequired[str]
+
+
 def evaluate_classifier(
     train_df: pd.DataFrame,
     test_df: pd.DataFrame,
@@ -143,7 +152,7 @@ def evaluate_classifier(
     epochs: int = 60,
     batch_size: int = 32,
     lr: float = 1e-3,
-) -> dict[str, object]:
+) -> ClassifierMetrics:
     train_X = pad_feature_matrix(train_df["vector"].tolist())
     test_X = pad_feature_matrix(test_df["vector"].tolist())
     max_dim = max(train_X.shape[1], test_X.shape[1])
@@ -177,8 +186,8 @@ def evaluate_classifier(
         pd.DataFrame({"symbol": test_df["symbol"], "actual": test_actual, "predicted": test_pred, "correct": (test_pred == test_actual)})
         .groupby("symbol", as_index=False)
         .agg(observations=("symbol", "size"), accuracy=("correct", "mean"))
-        .sort_values(["observations", "accuracy"], ascending=[False, False])
     )
+    company_stats = pd.DataFrame(company_stats).sort_values(["observations", "accuracy"], ascending=False)
 
     return {
         "train_accuracy": train_accuracy,
@@ -231,7 +240,7 @@ def resolve_default_paths(vectorizer: str | None = None) -> tuple[Path, Path]:
     raise FileNotFoundError("Could not find default train/test CSVs in datasets/.")
 
 
-def run_vectorizer(vectorizer: str, *, epochs: int, batch_size: int, lr: float, seed: int) -> dict[str, object]:
+def run_vectorizer(vectorizer: str, *, epochs: int, batch_size: int, lr: float, seed: int) -> ClassifierMetrics:
     train_path, test_path = resolve_default_paths(vectorizer)
     train_df = load_vectorized_dataset(train_path)
     test_df = load_vectorized_dataset(test_path)
