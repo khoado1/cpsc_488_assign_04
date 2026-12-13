@@ -1,4 +1,8 @@
-"""Shared pieces for the sequence classifiers (lstm_classifier.py, transformer_classifier.py).
+"""Shared pieces for the classifiers.
+
+Sequence models (lstm_classifier.py, transformer_classifier.py): data prep,
+vocabulary, training loop and evaluation. LLM classifiers (llm_classifier.py,
+rag_classifier.py): the gpt-oss request, answer parsing and retries.
 
 Both models use the same data, vocabulary, encoding, training loop and
 evaluation, so their results are directly comparable. Only the model differs.
@@ -6,9 +10,12 @@ evaluation, so their results are directly comparable. Only the model differs.
 
 from collections import Counter
 import json
+import re
+import time
 
 import numpy as np
 import pandas as pd
+import requests
 import torch
 from torch import nn
 from torch.utils.data import DataLoader, TensorDataset
@@ -22,6 +29,13 @@ MIN_FREQ = 2      # drop words seen only once in training (typos, rare names)
 MAX_LEN = 32      # headlines are padded or cut to this many tokens
 N_CLASSES = len(utils.IIS_LABELS)  # 7
 SEED = 42
+
+# LLM settings shared by llm_classifier.py and rag_classifier.py (report these).
+MODEL = "gpt-oss"
+API_URL = "https://ellm.nrp-nautilus.io/v1/chat/completions"
+TEMPERATURE = 0
+TIMEOUT_SECONDS = 120
+MAX_ATTEMPTS = 3
 
 
 # ---------------------------------------------------------------- steps 1-3
@@ -175,3 +189,58 @@ def evaluate_and_save(model: nn.Module, data: dict, name: str, settings: dict) -
     (out_dir / f"{name}_metrics.json").write_text(json.dumps(results, indent=2))
     print(f"\nMetrics saved to results/{name}_metrics.json")
     return results
+
+
+# ------------------------------------------------------------ LLM requests
+
+class LLMError(RuntimeError):
+    """The LLM could not be reached or did not return a usable score."""
+
+
+def parse_score(answer: str | None) -> int:
+    """Extract a valid IIS from the model's reply or raise LLMError.
+
+    Accepts plain JSON as well as JSON wrapped in ```json fences or text.
+    """
+    if not answer:
+        raise LLMError("empty answer")
+    match = re.search(r"\{.*?\}", answer, re.DOTALL)
+    if match is None:
+        raise LLMError(f"no JSON object in answer: {answer[:80]!r}")
+    try:
+        score = json.loads(match.group(0))["score"]
+    except (json.JSONDecodeError, KeyError, TypeError) as error:
+        raise LLMError(f"unreadable JSON: {match.group(0)[:80]!r}") from error
+    # bool is a subclass of int, so reject it explicitly.
+    if isinstance(score, bool) or not isinstance(score, int) or score not in utils.IIS_LABELS:
+        raise LLMError(f"score out of range: {score!r}")
+    return score
+
+
+def request_score(messages: list[dict], api_key: str, session: requests.Session | None = None) -> int:
+    """Send chat messages to gpt-oss and return the IIS it predicts, retrying on errors.
+
+    Raises PermissionError if the key is rejected (stop the run) and LLMError
+    after MAX_ATTEMPTS failed attempts (record the row as failed).
+    """
+    http = session or requests
+    headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+    payload = {"model": MODEL, "messages": messages, "temperature": TEMPERATURE}
+
+    last_error: Exception | None = None
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            response = http.post(API_URL, headers=headers, json=payload, timeout=TIMEOUT_SECONDS)
+            if response.status_code in (401, 403):
+                # A bad key will not fix itself; stop the whole run.
+                raise PermissionError(
+                    f"Nautilus returned HTTP {response.status_code}. Check NRP_KEY and model access."
+                )
+            response.raise_for_status()
+            answer = response.json()["choices"][0]["message"]["content"]
+            return parse_score(answer)
+        except (requests.RequestException, ValueError, KeyError, IndexError, TypeError, LLMError) as error:
+            last_error = error
+            if attempt < MAX_ATTEMPTS:
+                time.sleep(2 ** attempt)
+    raise LLMError(f"failed after {MAX_ATTEMPTS} attempts: {last_error}")

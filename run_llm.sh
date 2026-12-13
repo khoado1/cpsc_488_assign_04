@@ -1,5 +1,4 @@
 #!/bin/zsh
-# Run the Nautilus connection test without storing the API key in source.
 set -eu
 
 project_dir="${0:A:h}"
@@ -16,4 +15,4 @@ fi
 
 export NRP_KEY
 cd "$project_dir"
-exec "$project_dir/.venv/bin/python" "$project_dir/llm_classifier.py"
+exec "$project_dir/.venv/bin/python" "$project_dir/llm_classifier.py" "$@"
