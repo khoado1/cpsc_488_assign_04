@@ -82,3 +82,25 @@ brew update
 brew upgrade
 brew cleanup
 
+#Nautilus check
+#https://nrp.ai/llmtoken/
+
+read -rs 'NRP_KEY?Paste your NRP LLM API key: '
+echo
+export NRP_KEY
+
+curl -sS --max-time 30 \
+  -H "Authorization: Bearer $NRP_KEY" \
+  https://ellm.nrp-nautilus.io/v1/models
+
+curl -sS --max-time 120 \
+  https://ellm.nrp-nautilus.io/v1/chat/completions \
+  -H "Authorization: Bearer $NRP_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "gpt-oss",
+    "messages": [
+      {"role": "user", "content": "Reply with exactly: Connection successful"}
+    ],
+    "temperature": 0
+  }'

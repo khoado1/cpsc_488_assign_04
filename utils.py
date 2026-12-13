@@ -6,6 +6,10 @@ from sklearn.metrics import accuracy_score, confusion_matrix, precision_recall_f
 
 IIS_LABELS = list(range(-3, 4))
 
+def path_dataset() -> Path:
+    """Return the datasets/ folder next to this file."""
+    return Path(__file__).resolve().parent / "datasets"
+
 
 def load_and_validate_csv(filepath, schema):
     df = pd.read_csv(filepath)

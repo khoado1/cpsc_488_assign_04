@@ -1,7 +1,7 @@
 
 from pathlib import Path
 import pandas as pd
-
+import utils
 
 def load_dataset(filePath: Path) -> pd.DataFrame:
     """
@@ -159,7 +159,7 @@ def save_datasets(
 
 
 def main() -> int:
-    data_dir = Path(__file__).resolve().parent / "datasets"
+    data_dir = utils.path_dataset()
     news_df = load_dataset(data_dir / "news.csv")
     impact_df = load_dataset(data_dir / "historical_impacts_values.csv")
 
