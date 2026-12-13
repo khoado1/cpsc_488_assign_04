@@ -3,8 +3,24 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.metrics import accuracy_score, confusion_matrix, precision_recall_fscore_support
+import re
 
 IIS_LABELS = list(range(-3, 4))
+
+
+TOKEN_RE = re.compile(r"[a-z0-9']+")
+
+
+def tokenize(text) -> list[str]:
+    """Lowercase a headline and split it into word tokens.
+
+    Punctuation is dropped; numbers and apostrophes are kept. A missing
+    headline (NaN) gives an empty list instead of crashing.
+    """
+    if not isinstance(text, str):
+        return []
+    return TOKEN_RE.findall(text.lower())
+
 
 def path_dataset() -> Path:
     """Return the datasets/ folder next to this file."""

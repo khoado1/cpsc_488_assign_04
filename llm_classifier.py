@@ -162,7 +162,10 @@ def classify_sample(sample: pd.DataFrame, api_key: str, output_path: Path, resta
     with requests.Session() as session:
         for count, row in enumerate(todo.itertuples(index=False), start=1):
             try:
-                predicted, status = classify_headline(row.symbol, row.headline, api_key, session), "ok"
+                predicted, status = (
+                    classify_headline(str(row.symbol), str(row.headline), api_key, session),
+                    "ok",
+                )
             except LLMError as error:
                 predicted, status = pd.NA, f"failed: {error}"
             record = pd.DataFrame(
@@ -170,7 +173,7 @@ def classify_sample(sample: pd.DataFrame, api_key: str, output_path: Path, resta
                 columns=PREDICTION_COLUMNS,
             )
             record.to_csv(output_path, mode="a", header=False, index=False)
-            print(f"[{count}/{len(todo)}] {row.symbol} | true {row.IIS} | predicted {predicted} | {row.headline[:70]}")
+            print(f"[{count}/{len(todo)}] {row.symbol} | true {row.IIS} | predicted {predicted} | {str(row.headline)[:70]}")
 
     return pd.read_csv(output_path)
 

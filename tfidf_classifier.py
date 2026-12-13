@@ -134,16 +134,32 @@ def main() -> None:
         X_train, train["IIS"].to_numpy(),
         validation=(X_val, validation["IIS"].to_numpy()),
     )
-    metrics = evaluate_predictions(test["IIS"].to_numpy(), predict(model, X_test))
-    print("TF-IDF test results")
+    y_test = test["IIS"].to_numpy()
+    test_pred = predict(model, X_test)
+    output = {"test": evaluate_predictions(y_test, test_pred)}
+    print_metrics(f"TF-IDF test results ({len(y_test)} headlines)", output["test"])
+
+    # Score the same rows the LLM classified, for the Part 1/2 comparison.
+    sample_path = root / "datasets" / "llm_eval_sample.csv"
+    if sample_path.is_file():
+        sample = pd.read_csv(sample_path)
+        idx = sample["row_id"].to_numpy()
+        if not np.array_equal(y_test[idx], sample["IIS"].to_numpy()):
+            raise ValueError("llm_eval_sample.csv no longer matches test.csv; rerun the LLM sampling")
+        output["llm_sample"] = evaluate_predictions(y_test[idx], test_pred[idx])
+        print_metrics(f"TF-IDF on the LLM evaluation sample ({len(idx)} headlines)", output["llm_sample"])
+
+    results = root / "results"
+    results.mkdir(exist_ok=True)
+    (results / "tfidf_metrics.json").write_text(json.dumps(output, indent=2) + "\n")
+
+
+def print_metrics(title: str, metrics: dict) -> None:
+    print(title)
     for key in ("accuracy", "macro_precision", "macro_recall", "macro_f1"):
         print(f"{key}: {metrics[key]:.4%}")
     print("Confusion matrix (rows actual, columns predicted, IIS -3 through 3)")
     print(np.array(metrics["confusion_matrix"]))
-
-    results = root / "results"
-    results.mkdir(exist_ok=True)
-    (results / "tfidf_metrics.json").write_text(json.dumps(metrics, indent=2) + "\n")
 
 
 if __name__ == "__main__":
