@@ -203,7 +203,11 @@ def calculate_impacts(prices: pd.DataFrame) -> pd.DataFrame:
         .rename(columns={"daily_return": "market_return"})
         .dropna(subset=["market_return"])
     )
-    stocks = data.loc[~data["symbol"].eq(MARKET_SYMBOL)].merge(
+    # A newly listed stock's first price has no prior close. Its missing
+    # return would propagate through every subsequent cumulative sum.
+    stocks = data.loc[
+        ~data["symbol"].eq(MARKET_SYMBOL) & data["daily_return"].notna()
+    ].merge(
         market_returns,
         on="date",
         how="inner",

@@ -16,6 +16,9 @@ datasets/news_tfidf_test.csv
 datasets/news_tfidf_train.csv
 datasets/news.csv
 datasets/sp500.csv
+datasets/train.csv
+datasets/validation.csv
+datasets/test.csv
 datasets/historical_impacts_values.csv
 datasets/historical_prices.csv
 datasets/news_dtm_test.csv
