@@ -26,6 +26,9 @@ def path_dataset() -> Path:
     """Return the datasets/ folder next to this file."""
     return Path(__file__).resolve().parent / "datasets"
 
+def path_results() -> Path:
+    """Return the results/ folder next to this file."""
+    return Path(__file__).resolve().parent / "results"
 
 def load_and_validate_csv(filepath, schema):
     df = pd.read_csv(filepath)

@@ -169,6 +169,7 @@ def main() -> int:
         return 1
 
     data_dir = utils.path_dataset()
+    results_dir = utils.path_results()
     sample = load_eval_sample(data_dir, args.sample_size, args.seed, args.new_sample)
     output_path = data_dir / "llm_predictions.csv"
     try:
@@ -179,7 +180,7 @@ def main() -> int:
     except KeyboardInterrupt:
         print("\nStopped. Run again to resume from the saved predictions.")
         return 130
-    report(predictions, data_dir / "llm_metrics.json")
+    report(predictions, results_dir / "llm_metrics.json")
     return 0
 
 
