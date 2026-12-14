@@ -3,8 +3,10 @@ __pycache__/
 datasets/
 news_datasets/
 tmp/
+submission/
 
 news_datasets.zip
+submission.zip
 
 *.pyc
 ~$*.docx
