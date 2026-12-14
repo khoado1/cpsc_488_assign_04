@@ -1,0 +1,23 @@
+news_id,headline,subject,predicate,object
+N01,Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma,Gilead,acquired,Kite Pharma
+N02,"Gilead, Kite Pharma Report Expiration Of HSR Waiting Period",,,
+N03,Gilead Subsidiary Kite Announces FDA Approval For Yescarta,Kite,subsidiaryOf,Gilead
+N03,Gilead Subsidiary Kite Announces FDA Approval For Yescarta,Kite,develops,Yescarta
+N04,Gilead Volatile After Kite Pharma's Yescarta Gets FDA Approval,Kite Pharma,develops,Yescarta
+N05,Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M,Kite Pharma,subsidiaryOf,Gilead Sciences
+N05,Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M,Gilead Sciences,acquired,Cell Design Labs
+N06,"Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma",Pfizer,develops,Utomilumab
+N06,"Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma",Kite Pharma,subsidiaryOf,Gilead
+N07,"Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments",Kite,subsidiaryOf,Gilead
+N08,"Gilead Subsidiary Kite Acquires Certain Facilities From Astellas, No Terms Disclosed",Kite,subsidiaryOf,Gilead
+N09,"Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline",Kite Pharma,subsidiaryOf,Gilead
+N10,Gilead's Kite Reports Initial Results From Phase 1 Study Of T-Cell Receptor Cell Therapy In HPV-16-Positive Solid Tumors: NCI Study Shows Investigational Therapy Induces Response In Patients with Epithelial Cancers,Kite,subsidiaryOf,Gilead
+N10,Gilead's Kite Reports Initial Results From Phase 1 Study Of T-Cell Receptor Cell Therapy In HPV-16-Positive Solid Tumors: NCI Study Shows Investigational Therapy Induces Response In Patients with Epithelial Cancers,Kite,develops,T-Cell Receptor Cell Therapy
+N11,Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018,Kite Pharma,develops,KTE‑X19
+N11,Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018,Kite Pharma,subsidiaryOf,Gilead
+N12,Gilead advancing U.S. application for Kite cell therapy for mantle cell lymphoma,Kite,develops,cell therapy
+N13,Gilead's Kite Reports Clinical Collaboration With Humanigen To Evaluate Investigational Combination of Yescarta® with Lenzilumab in Relapsed/Refractory Diffuse Large B-Cell Lymphoma,Kite,subsidiaryOf,Gilead
+N14,Gilead's Kite And Kiniksa Pharmaceuticals Announce Clinical Collaboration Evaluating Investigational Combination Of Yescarta And Mavrilimumab In Relapsed Or Refractory Large B-Cell Lymphoma,Kite,subsidiaryOf,Gilead
+N15,U.S. FDA Grants Priority Review For Kite's KTE-X19 Biologics License Application In Relapsed Or Refractory Mantle Cell Lymphoma; NOTE: Kite Is A Gilead Co.,Kite,develops,KTE‑X19
+N15,U.S. FDA Grants Priority Review For Kite's KTE-X19 Biologics License Application In Relapsed Or Refractory Mantle Cell Lymphoma; NOTE: Kite Is A Gilead Co.,Kite,subsidiaryOf,Gilead
+N16,"Gilead's Kite Pharma Reports Yescarta Data Showing Response Rates In Relapsed, Refractory Indolent Non-Hodgkin Lymphoma To Be Presented At ASCO",Kite,subsidiaryOf,Gilead

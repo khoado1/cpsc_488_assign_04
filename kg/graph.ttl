@@ -1,0 +1,628 @@
+@prefix fin: <http://example.org/fin#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+fin:FinancialNewsOntology a owl:Ontology ;
+    rdfs:label "Financial news ontology: Gilead / Kite Pharma CAR-T" .
+
+fin:News_N01 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N01 ;
+    fin:headline "Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Juno_Therapeutics,
+        fin:Kite_Pharma ;
+    fin:newsId "N01" ;
+    fin:publishedDate "2017-08-28"^^xsd:date ;
+    fin:reports fin:Event_N01 ;
+    fin:url "https://www.benzinga.com/trading-ideas/technicals/17/08/9983470/juno-therapeutics-jumps-17-after-gileads-purchase-of-kite-pha"^^xsd:anyURI .
+
+fin:News_N02 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N02 ;
+    fin:headline "Gilead, Kite Pharma Report Expiration Of HSR Waiting Period" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N02" ;
+    fin:publishedDate "2017-09-26"^^xsd:date ;
+    fin:reports fin:Event_N02 ;
+    fin:url "https://www.benzinga.com/news/m-a/17/09/10100687/gilead-kite-pharma-report-expiration-of-hsr-waiting-period"^^xsd:anyURI .
+
+fin:News_N03 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N03 ;
+    fin:headline "Gilead Subsidiary Kite Announces FDA Approval For Yescarta" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N03" ;
+    fin:publishedDate "2017-10-18"^^xsd:date ;
+    fin:reports fin:Event_N03 ;
+    fin:url "https://www.benzinga.com/general/biotech/17/10/10196833/gilead-subsidiary-kite-announces-fda-approval-for-yescarta"^^xsd:anyURI .
+
+fin:News_N04 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N04 ;
+    fin:headline "Gilead Volatile After Kite Pharma's Yescarta Gets FDA Approval" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N04" ;
+    fin:publishedDate "2017-10-19"^^xsd:date ;
+    fin:reports fin:Event_N04 ;
+    fin:url "https://www.benzinga.com/trading-ideas/technicals/17/10/10199980/gilead-volatile-after-kite-pharmas-yecarta-gets-fda-approval"^^xsd:anyURI .
+
+fin:News_N05 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N05 ;
+    fin:headline "Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M" ;
+    fin:mentions fin:Cell_Design_Labs,
+        fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N05" ;
+    fin:publishedDate "2017-12-07"^^xsd:date ;
+    fin:reports fin:Event_N05 ;
+    fin:url "https://www.benzinga.com/news/m-a/17/12/10888530/gilead-sciences-reports-deal-with-subsidiary-kite-to-acquire-cell-design-lab"^^xsd:anyURI .
+
+fin:News_N06 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N06 ;
+    fin:headline "Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma,
+        fin:Pfizer ;
+    fin:newsId "N06" ;
+    fin:publishedDate "2018-01-18"^^xsd:date ;
+    fin:reports fin:Event_N06 ;
+    fin:url "https://www.benzinga.com/news/fda/18/01/11045982/gileads-kite-pharma-reports-clinical-collaboration-to-evaluate-investigation"^^xsd:anyURI .
+
+fin:News_N07 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N07 ;
+    fin:headline "Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma,
+        fin:Sangamo_Therapeutics ;
+    fin:newsId "N07" ;
+    fin:publishedDate "2018-02-22"^^xsd:date ;
+    fin:reports fin:Event_N07 ;
+    fin:url "https://www.benzinga.com/news/contracts/18/02/11240911/gileads-kite-sangamo-therapeutics-partner-to-develop-generation-engine"^^xsd:anyURI .
+
+fin:News_N08 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N08 ;
+    fin:headline "Gilead Subsidiary Kite Acquires Certain Facilities From Astellas, No Terms Disclosed" ;
+    fin:mentions fin:Astellas,
+        fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N08" ;
+    fin:publishedDate "2018-04-18"^^xsd:date ;
+    fin:reports fin:Event_N08 ;
+    fin:url "https://www.benzinga.com/news/m-a/18/04/11540202/gilead-subsidiary-kite-acquires-certain-facilities-from-astellas-no-terms-di"^^xsd:anyURI .
+
+fin:News_N09 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N09 ;
+    fin:headline "Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma,
+        fin:National_Cancer_Institute ;
+    fin:newsId "N09" ;
+    fin:publishedDate "2018-05-15"^^xsd:date ;
+    fin:reports fin:Event_N09 ;
+    fin:url "https://www.benzinga.com/news/fda/18/05/11713233/gileads-kite-pharma-reports-new-global-facilities-expanded-collaboration-wit"^^xsd:anyURI .
+
+fin:News_N10 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N10 ;
+    fin:headline "Gilead's Kite Reports Initial Results From Phase 1 Study Of T-Cell Receptor Cell Therapy In HPV-16-Positive Solid Tumors: NCI Study Shows Investigational Therapy Induces Response In Patients with Epithelial Cancers" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma,
+        fin:National_Cancer_Institute ;
+    fin:newsId "N10" ;
+    fin:publishedDate "2018-06-04"^^xsd:date ;
+    fin:reports fin:Event_N10 ;
+    fin:url "https://www.benzinga.com/news/fda/18/06/11821881/gileads-kite-reports-initial-results-from-phase-1-study-of-t-cell-receptor-c"^^xsd:anyURI .
+
+fin:News_N11 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N11 ;
+    fin:headline "Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N11" ;
+    fin:publishedDate "2018-12-04"^^xsd:date ;
+    fin:reports fin:Event_N11 ;
+    fin:url "https://www.benzinga.com/news/18/12/12792827/gileads-kite-announces-updated-data-from-zuma-3-study-of-kte-x19-in-adult-patien"^^xsd:anyURI .
+
+fin:News_N12 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N12 ;
+    fin:headline "Gilead advancing U.S. application for Kite cell therapy for mantle cell lymphoma" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N12" ;
+    fin:publishedDate "2019-05-03"^^xsd:date ;
+    fin:reports fin:Event_N12 ;
+    fin:url "https://seekingalpha.com/news/3458677-gilead-advancing-u-s-application-kite-cell-therapy-mantle-cell-lymphoma?source=partner_benzinga"^^xsd:anyURI .
+
+fin:News_N13 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N13 ;
+    fin:headline "Gilead's Kite Reports Clinical Collaboration With Humanigen To Evaluate Investigational Combination of Yescarta® with Lenzilumab in Relapsed/Refractory Diffuse Large B-Cell Lymphoma" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Humanigen,
+        fin:Kite_Pharma ;
+    fin:newsId "N13" ;
+    fin:publishedDate "2019-05-31"^^xsd:date ;
+    fin:reports fin:Event_N13 ;
+    fin:url "https://www.benzinga.com/news/19/05/13839904/gileads-kite-reports-clinical-collaboration-with-humanigen-to-evaluate-investigational-combination-o"^^xsd:anyURI .
+
+fin:News_N14 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N14 ;
+    fin:headline "Gilead's Kite And Kiniksa Pharmaceuticals Announce Clinical Collaboration Evaluating Investigational Combination Of Yescarta And Mavrilimumab In Relapsed Or Refractory Large B-Cell Lymphoma" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kiniksa,
+        fin:Kite_Pharma ;
+    fin:newsId "N14" ;
+    fin:publishedDate "2019-12-11"^^xsd:date ;
+    fin:reports fin:Event_N14 ;
+    fin:url "https://www.benzinga.com/general/biotech/19/12/14970915/gileads-kite-and-kiniksa-pharmaceuticals-announce-clinical-collaboration-evaluating-investigation"^^xsd:anyURI .
+
+fin:News_N15 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N15 ;
+    fin:headline "U.S. FDA Grants Priority Review For Kite's KTE-X19 Biologics License Application In Relapsed Or Refractory Mantle Cell Lymphoma; NOTE: Kite Is A Gilead Co." ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N15" ;
+    fin:publishedDate "2020-02-10"^^xsd:date ;
+    fin:reports fin:Event_N15 ;
+    fin:url "https://www.benzinga.com/general/biotech/20/02/15288638/u-s-fda-grants-priority-review-for-kites-kte-x19-biologics-license-application-in-relapsed-or-ref"^^xsd:anyURI .
+
+fin:News_N16 a fin:FinancialNews ;
+    fin:hasMarketImpact fin:Impact_N16 ;
+    fin:headline "Gilead's Kite Pharma Reports Yescarta Data Showing Response Rates In Relapsed, Refractory Indolent Non-Hodgkin Lymphoma To Be Presented At ASCO" ;
+    fin:mentions fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:newsId "N16" ;
+    fin:publishedDate "2020-05-29"^^xsd:date ;
+    fin:reports fin:Event_N16 ;
+    fin:url "https://www.benzinga.com/news/20/05/16137096/gileads-kite-pharma-reports-yescarta-data-showing-response-rates-in-relapsed-refractory-indolent-non"^^xsd:anyURI .
+
+fin:acquired a owl:ObjectProperty ;
+    rdfs:label "acquired" ;
+    rdfs:comment "The company acquired the other company." ;
+    rdfs:domain fin:Company ;
+    rdfs:range fin:Company .
+
+fin:decidedBy a owl:ObjectProperty ;
+    rdfs:label "decidedBy" ;
+    rdfs:comment "The regulator made or reviews the decision." ;
+    rdfs:domain fin:Event ;
+    rdfs:range fin:Regulator .
+
+fin:develops a owl:ObjectProperty ;
+    rdfs:label "develops" ;
+    rdfs:comment "The company develops or offers the product." ;
+    rdfs:domain fin:Company ;
+    rdfs:range fin:ProductOrService .
+
+fin:eventDate a owl:DatatypeProperty ;
+    rdfs:label "eventDate" ;
+    rdfs:comment "Date of the event." ;
+    rdfs:domain fin:Event ;
+    rdfs:range xsd:date .
+
+fin:eventType a owl:DatatypeProperty ;
+    rdfs:label "eventType" ;
+    rdfs:comment "Event label from the picks (acquisition, approval, ...)." ;
+    rdfs:domain fin:Event ;
+    rdfs:range xsd:string .
+
+fin:hasMarketImpact a owl:ObjectProperty ;
+    rdfs:label "hasMarketImpact" ;
+    rdfs:comment "The article or event is associated with the market impact." ;
+    rdfs:range fin:MarketImpact .
+
+fin:headline a owl:DatatypeProperty ;
+    rdfs:label "headline" ;
+    rdfs:comment "The news headline text." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:string .
+
+fin:iisScore a owl:DatatypeProperty ;
+    rdfs:label "iisScore" ;
+    rdfs:comment "Information Impact Score from -3 to 3." ;
+    rdfs:domain fin:MarketImpact ;
+    rdfs:range xsd:integer .
+
+fin:impactOn a owl:ObjectProperty ;
+    rdfs:label "impactOn" ;
+    rdfs:comment "The company whose stock reacted." ;
+    rdfs:domain fin:MarketImpact ;
+    rdfs:range fin:Company .
+
+fin:involves a owl:ObjectProperty ;
+    rdfs:label "involves" ;
+    rdfs:comment "The company takes part in the event." ;
+    rdfs:domain fin:Event ;
+    rdfs:range fin:Company .
+
+fin:mentions a owl:ObjectProperty ;
+    rdfs:label "mentions" ;
+    rdfs:comment "The article names the company." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range fin:Company .
+
+fin:name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:comment "Display name of a company, product or regulator." ;
+    rdfs:range xsd:string .
+
+fin:newsId a owl:DatatypeProperty ;
+    rdfs:label "newsId" ;
+    rdfs:comment "ID from kg/selected_articles.csv, e.g. N01." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:string .
+
+fin:owns a owl:ObjectProperty ;
+    rdfs:label "owns" ;
+    owl:inverseOf fin:subsidiaryOf .
+
+fin:publishedDate a owl:DatatypeProperty ;
+    rdfs:label "publishedDate" ;
+    rdfs:comment "Publication date." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:date .
+
+fin:relatesTo a owl:ObjectProperty ;
+    rdfs:label "relatesTo" ;
+    rdfs:comment "The event concerns the product." ;
+    rdfs:domain fin:Event ;
+    rdfs:range fin:ProductOrService .
+
+fin:reports a owl:ObjectProperty ;
+    rdfs:label "reports" ;
+    rdfs:comment "The article reports the event." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range fin:Event .
+
+fin:symbol a owl:DatatypeProperty ;
+    rdfs:label "symbol" ;
+    rdfs:comment "Ticker of the stock the score was measured on." ;
+    rdfs:domain fin:MarketImpact ;
+    rdfs:range xsd:string .
+
+fin:tickerSymbol a owl:DatatypeProperty ;
+    rdfs:label "tickerSymbol" ;
+    rdfs:comment "Stock ticker, e.g. GILD." ;
+    rdfs:domain fin:Company ;
+    rdfs:range xsd:string .
+
+fin:url a owl:DatatypeProperty ;
+    rdfs:label "url" ;
+    rdfs:comment "Source URL." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:anyURI .
+
+fin:Event_N01 a fin:Acquisition ;
+    fin:eventDate "2017-08-28"^^xsd:date ;
+    fin:eventType "acquisition" ;
+    fin:hasMarketImpact fin:Impact_N01 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Juno_Therapeutics,
+        fin:Kite_Pharma .
+
+fin:Event_N02 a fin:RegulatoryReview ;
+    fin:eventDate "2017-09-26"^^xsd:date ;
+    fin:eventType "regulatory" ;
+    fin:hasMarketImpact fin:Impact_N02 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma .
+
+fin:Event_N03 a fin:RegulatoryApproval ;
+    fin:decidedBy fin:FDA ;
+    fin:eventDate "2017-10-18"^^xsd:date ;
+    fin:eventType "approval" ;
+    fin:hasMarketImpact fin:Impact_N03 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:relatesTo fin:Yescarta .
+
+fin:Event_N04 a fin:RegulatoryApproval ;
+    fin:decidedBy fin:FDA ;
+    fin:eventDate "2017-10-19"^^xsd:date ;
+    fin:eventType "approval" ;
+    fin:hasMarketImpact fin:Impact_N04 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:relatesTo fin:Yescarta .
+
+fin:Event_N05 a fin:Acquisition ;
+    fin:eventDate "2017-12-07"^^xsd:date ;
+    fin:eventType "acquisition" ;
+    fin:hasMarketImpact fin:Impact_N05 ;
+    fin:involves fin:Cell_Design_Labs,
+        fin:Gilead_Sciences,
+        fin:Kite_Pharma .
+
+fin:Event_N06 a fin:Partnership ;
+    fin:eventDate "2018-01-18"^^xsd:date ;
+    fin:eventType "partnership" ;
+    fin:hasMarketImpact fin:Impact_N06 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma,
+        fin:Pfizer ;
+    fin:relatesTo fin:Utomilumab,
+        fin:Yescarta .
+
+fin:Event_N07 a fin:Partnership ;
+    fin:eventDate "2018-02-22"^^xsd:date ;
+    fin:eventType "partnership" ;
+    fin:hasMarketImpact fin:Impact_N07 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma,
+        fin:Sangamo_Therapeutics .
+
+fin:Event_N08 a fin:Acquisition ;
+    fin:eventDate "2018-04-18"^^xsd:date ;
+    fin:eventType "acquisition" ;
+    fin:hasMarketImpact fin:Impact_N08 ;
+    fin:involves fin:Astellas,
+        fin:Gilead_Sciences,
+        fin:Kite_Pharma .
+
+fin:Event_N09 a fin:Partnership ;
+    fin:eventDate "2018-05-15"^^xsd:date ;
+    fin:eventType "partnership" ;
+    fin:hasMarketImpact fin:Impact_N09 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma,
+        fin:National_Cancer_Institute .
+
+fin:Event_N10 a fin:ClinicalTrialResult ;
+    fin:eventDate "2018-06-04"^^xsd:date ;
+    fin:eventType "trial" ;
+    fin:hasMarketImpact fin:Impact_N10 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma,
+        fin:National_Cancer_Institute ;
+    fin:relatesTo fin:T_Cell_Receptor_Cell_Therapy .
+
+fin:Event_N11 a fin:ClinicalTrialResult ;
+    fin:eventDate "2018-12-04"^^xsd:date ;
+    fin:eventType "trial" ;
+    fin:hasMarketImpact fin:Impact_N11 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:relatesTo fin:KTE_X19 .
+
+fin:Event_N12 a fin:Filing ;
+    fin:eventDate "2019-05-03"^^xsd:date ;
+    fin:eventType "filing" ;
+    fin:hasMarketImpact fin:Impact_N12 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma .
+
+fin:Event_N13 a fin:Partnership ;
+    fin:eventDate "2019-05-31"^^xsd:date ;
+    fin:eventType "partnership" ;
+    fin:hasMarketImpact fin:Impact_N13 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Humanigen,
+        fin:Kite_Pharma ;
+    fin:relatesTo fin:Lenzilumab,
+        fin:Yescarta .
+
+fin:Event_N14 a fin:Partnership ;
+    fin:eventDate "2019-12-11"^^xsd:date ;
+    fin:eventType "partnership" ;
+    fin:hasMarketImpact fin:Impact_N14 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kiniksa,
+        fin:Kite_Pharma ;
+    fin:relatesTo fin:Mavrilimumab,
+        fin:Yescarta .
+
+fin:Event_N15 a fin:RegulatoryReview ;
+    fin:decidedBy fin:FDA ;
+    fin:eventDate "2020-02-10"^^xsd:date ;
+    fin:eventType "regulatory" ;
+    fin:hasMarketImpact fin:Impact_N15 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:relatesTo fin:KTE_X19 .
+
+fin:Event_N16 a fin:Event ;
+    fin:eventDate "2020-05-29"^^xsd:date ;
+    fin:eventType "other" ;
+    fin:hasMarketImpact fin:Impact_N16 ;
+    fin:involves fin:Gilead_Sciences,
+        fin:Kite_Pharma ;
+    fin:relatesTo fin:Yescarta .
+
+fin:Filing a owl:Class ;
+    rdfs:label "Filing" ;
+    rdfs:comment "A company submits an application to a regulator." ;
+    rdfs:subClassOf fin:Event .
+
+fin:Lenzilumab a fin:ProductOrService ;
+    fin:name "Lenzilumab" .
+
+fin:Mavrilimumab a fin:ProductOrService ;
+    fin:name "Mavrilimumab" .
+
+fin:subsidiaryOf a owl:ObjectProperty ;
+    rdfs:label "subsidiaryOf" ;
+    rdfs:comment "The company is owned by the other company." ;
+    rdfs:domain fin:Company ;
+    rdfs:range fin:Company .
+
+fin:Astellas a fin:Company ;
+    fin:name "Astellas" .
+
+fin:ClinicalTrialResult a owl:Class ;
+    rdfs:label "ClinicalTrialResult" ;
+    rdfs:comment "Clinical trial data for a product." ;
+    rdfs:subClassOf fin:Event .
+
+fin:Humanigen a fin:Company ;
+    fin:name "Humanigen" .
+
+fin:Impact_N01 a fin:MarketImpact ;
+    fin:iisScore 3 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N02 a fin:MarketImpact ;
+    fin:iisScore -2 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N03 a fin:MarketImpact ;
+    fin:iisScore 0 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N04 a fin:MarketImpact ;
+    fin:iisScore 0 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N05 a fin:MarketImpact ;
+    fin:iisScore 0 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N06 a fin:MarketImpact ;
+    fin:iisScore 0 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N07 a fin:MarketImpact ;
+    fin:iisScore 0 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N08 a fin:MarketImpact ;
+    fin:iisScore 0 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N09 a fin:MarketImpact ;
+    fin:iisScore 0 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N10 a fin:MarketImpact ;
+    fin:iisScore 1 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N11 a fin:MarketImpact ;
+    fin:iisScore 1 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N12 a fin:MarketImpact ;
+    fin:iisScore 1 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N13 a fin:MarketImpact ;
+    fin:iisScore 0 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N14 a fin:MarketImpact ;
+    fin:iisScore -1 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N15 a fin:MarketImpact ;
+    fin:iisScore -2 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Impact_N16 a fin:MarketImpact ;
+    fin:iisScore -1 ;
+    fin:impactOn fin:Gilead_Sciences ;
+    fin:symbol "GILD" .
+
+fin:Juno_Therapeutics a fin:Company ;
+    fin:name "Juno Therapeutics" .
+
+fin:Kiniksa a fin:Company ;
+    fin:name "Kiniksa" .
+
+fin:Pfizer a fin:Company ;
+    fin:develops fin:Utomilumab ;
+    fin:name "Pfizer" .
+
+fin:Regulator a owl:Class ;
+    rdfs:label "Regulator" ;
+    rdfs:comment "A regulatory body that approves or reviews products (e.g. FDA, EMA)." .
+
+fin:RegulatoryApproval a owl:Class ;
+    rdfs:label "RegulatoryApproval" ;
+    rdfs:comment "A regulator approves a product." ;
+    rdfs:subClassOf fin:Event .
+
+fin:RegulatoryReview a owl:Class ;
+    rdfs:label "RegulatoryReview" ;
+    rdfs:comment "A regulatory step short of approval (review, waiting period, recommendation)." ;
+    rdfs:subClassOf fin:Event .
+
+fin:Sangamo_Therapeutics a fin:Company ;
+    fin:name "Sangamo Therapeutics" .
+
+fin:T_Cell_Receptor_Cell_Therapy a fin:ProductOrService ;
+    fin:name "T-Cell Receptor Cell Therapy" .
+
+fin:Utomilumab a fin:ProductOrService ;
+    fin:name "Utomilumab" .
+
+fin:Acquisition a owl:Class ;
+    rdfs:label "Acquisition" ;
+    rdfs:comment "One company buys another company or its assets." ;
+    rdfs:subClassOf fin:Event .
+
+fin:Cell_Design_Labs a fin:Company ;
+    fin:name "Cell Design Labs" .
+
+fin:FDA a fin:Regulator ;
+    fin:name "FDA" .
+
+fin:KTE_X19 a fin:ProductOrService ;
+    fin:name "KTE-X19" .
+
+fin:National_Cancer_Institute a fin:Company ;
+    fin:name "National Cancer Institute" .
+
+fin:Partnership a owl:Class ;
+    rdfs:label "Partnership" ;
+    rdfs:comment "A collaboration or partnership between companies." ;
+    rdfs:subClassOf fin:Event .
+
+fin:Yescarta a fin:ProductOrService ;
+    fin:name "Yescarta" .
+
+fin:ProductOrService a owl:Class ;
+    rdfs:label "ProductOrService" ;
+    rdfs:comment "A product or service of a company (e.g. the CAR-T therapy Yescarta)." .
+
+fin:Event a owl:Class ;
+    rdfs:label "Event" ;
+    rdfs:comment "A business or financial event reported in the news." .
+
+fin:Company a owl:Class ;
+    rdfs:label "Company" ;
+    rdfs:comment "A company mentioned in financial news (e.g. Gilead, Kite Pharma)." .
+
+fin:MarketImpact a owl:Class ;
+    rdfs:label "MarketImpact" ;
+    rdfs:comment "The observed market impact (IIS score, -3..3) of a news event on a stock." .
+
+fin:FinancialNews a owl:Class ;
+    rdfs:label "FinancialNews" ;
+    rdfs:comment "A financial news article or report (one headline here)." .
+
+fin:Kite_Pharma a fin:Company ;
+    fin:develops fin:KTE_X19,
+        fin:T_Cell_Receptor_Cell_Therapy,
+        fin:Yescarta ;
+    fin:name "Kite Pharma" ;
+    fin:subsidiaryOf fin:Gilead_Sciences .
+
+fin:Gilead_Sciences a fin:Company ;
+    fin:acquired fin:Cell_Design_Labs,
+        fin:Kite_Pharma ;
+    fin:name "Gilead Sciences" ;
+    fin:tickerSymbol "GILD" .
+

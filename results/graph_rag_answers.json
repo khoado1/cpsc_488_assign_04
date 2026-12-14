@@ -1,0 +1,371 @@
+[
+  {
+    "question": "Which company develops KTE-X19?",
+    "entities": [
+      "KTE-X19"
+    ],
+    "event_types": [],
+    "triples": [
+      [
+        "News_N11",
+        "reports",
+        "Event_N11"
+      ],
+      [
+        "Event_N11",
+        "type",
+        "ClinicalTrialResult"
+      ],
+      [
+        "Event_N11",
+        "hasMarketImpact.iisScore",
+        "1"
+      ],
+      [
+        "Event_N11",
+        "involves",
+        "Gilead Sciences"
+      ],
+      [
+        "Event_N11",
+        "involves",
+        "Kite Pharma"
+      ],
+      [
+        "Event_N11",
+        "relatesTo",
+        "KTE-X19"
+      ],
+      [
+        "News_N15",
+        "reports",
+        "Event_N15"
+      ],
+      [
+        "Event_N15",
+        "type",
+        "RegulatoryReview"
+      ],
+      [
+        "Event_N15",
+        "hasMarketImpact.iisScore",
+        "-2"
+      ],
+      [
+        "Event_N15",
+        "involves",
+        "Gilead Sciences"
+      ],
+      [
+        "Event_N15",
+        "involves",
+        "Kite Pharma"
+      ],
+      [
+        "Event_N15",
+        "relatesTo",
+        "KTE-X19"
+      ],
+      [
+        "Event_N15",
+        "decidedBy",
+        "FDA"
+      ],
+      [
+        "Kite Pharma",
+        "develops",
+        "KTE-X19"
+      ],
+      [
+        "Kite Pharma",
+        "subsidiaryOf",
+        "Gilead Sciences"
+      ],
+      [
+        "Impact_N11",
+        "impactOn",
+        "Gilead Sciences"
+      ],
+      [
+        "Impact_N15",
+        "impactOn",
+        "Gilead Sciences"
+      ]
+    ],
+    "news": [
+      {
+        "id": "N11",
+        "date": "2018-12-04",
+        "headline": "Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018"
+      },
+      {
+        "id": "N15",
+        "date": "2020-02-10",
+        "headline": "U.S. FDA Grants Priority Review For Kite's KTE-X19 Biologics License Application In Relapsed Or Refractory Mantle Cell Lymphoma; NOTE: Kite Is A Gilead Co."
+      }
+    ],
+    "answer": "Kite Pharma is the company that develops KTE‑X19【N11】【N15】.",
+    "cited": [
+      "N11",
+      "N15"
+    ]
+  },
+  {
+    "question": "Which companies did Kite Pharma partner with to test combinations with Yescarta, and when?",
+    "entities": [
+      "Kite Pharma",
+      "Yescarta"
+    ],
+    "event_types": [
+      "Partnership"
+    ],
+    "triples": [
+      [
+        "News_N06",
+        "reports",
+        "Event_N06"
+      ],
+      [
+        "Event_N06",
+        "type",
+        "Partnership"
+      ],
+      [
+        "Event_N06",
+        "hasMarketImpact.iisScore",
+        "0"
+      ],
+      [
+        "Event_N06",
+        "involves",
+        "Gilead Sciences"
+      ],
+      [
+        "Event_N06",
+        "involves",
+        "Kite Pharma"
+      ],
+      [
+        "Event_N06",
+        "involves",
+        "Pfizer"
+      ],
+      [
+        "Event_N06",
+        "relatesTo",
+        "Utomilumab"
+      ],
+      [
+        "Event_N06",
+        "relatesTo",
+        "Yescarta"
+      ],
+      [
+        "News_N13",
+        "reports",
+        "Event_N13"
+      ],
+      [
+        "Event_N13",
+        "type",
+        "Partnership"
+      ],
+      [
+        "Event_N13",
+        "hasMarketImpact.iisScore",
+        "0"
+      ],
+      [
+        "Event_N13",
+        "involves",
+        "Gilead Sciences"
+      ],
+      [
+        "Event_N13",
+        "involves",
+        "Humanigen"
+      ],
+      [
+        "Event_N13",
+        "involves",
+        "Kite Pharma"
+      ],
+      [
+        "Event_N13",
+        "relatesTo",
+        "Lenzilumab"
+      ],
+      [
+        "Event_N13",
+        "relatesTo",
+        "Yescarta"
+      ],
+      [
+        "News_N14",
+        "reports",
+        "Event_N14"
+      ],
+      [
+        "Event_N14",
+        "type",
+        "Partnership"
+      ],
+      [
+        "Event_N14",
+        "hasMarketImpact.iisScore",
+        "-1"
+      ],
+      [
+        "Event_N14",
+        "involves",
+        "Gilead Sciences"
+      ],
+      [
+        "Event_N14",
+        "involves",
+        "Kiniksa"
+      ],
+      [
+        "Event_N14",
+        "involves",
+        "Kite Pharma"
+      ],
+      [
+        "Event_N14",
+        "relatesTo",
+        "Mavrilimumab"
+      ],
+      [
+        "Event_N14",
+        "relatesTo",
+        "Yescarta"
+      ],
+      [
+        "Kite Pharma",
+        "develops",
+        "Yescarta"
+      ],
+      [
+        "Kite Pharma",
+        "subsidiaryOf",
+        "Gilead Sciences"
+      ],
+      [
+        "Pfizer",
+        "develops",
+        "Utomilumab"
+      ],
+      [
+        "Impact_N06",
+        "impactOn",
+        "Gilead Sciences"
+      ],
+      [
+        "Impact_N13",
+        "impactOn",
+        "Gilead Sciences"
+      ],
+      [
+        "Impact_N14",
+        "impactOn",
+        "Gilead Sciences"
+      ]
+    ],
+    "news": [
+      {
+        "id": "N06",
+        "date": "2018-01-18",
+        "headline": "Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma"
+      },
+      {
+        "id": "N13",
+        "date": "2019-05-31",
+        "headline": "Gilead's Kite Reports Clinical Collaboration With Humanigen To Evaluate Investigational Combination of Yescarta® with Lenzilumab in Relapsed/Refractory Diffuse Large B-Cell Lymphoma"
+      },
+      {
+        "id": "N14",
+        "date": "2019-12-11",
+        "headline": "Gilead's Kite And Kiniksa Pharmaceuticals Announce Clinical Collaboration Evaluating Investigational Combination Of Yescarta And Mavrilimumab In Relapsed Or Refractory Large B-Cell Lymphoma"
+      }
+    ],
+    "answer": "Kite Pharma has announced three clinical collaborations to test Yescarta in combination with other agents:\n\n- **Pfizer** – evaluating Yescarta + Utomilumab, announced on 2018‑01‑18【N06】.  \n- **Humanigen** – evaluating Yescarta + Lenzilumab, announced on 2019‑05‑31【N13】.  \n- **Kiniksa Pharmaceuticals** – evaluating Yescarta + Mavrilimumab, announced on 2019‑12‑11【N14】.",
+    "cited": [
+      "N06",
+      "N13",
+      "N14"
+    ]
+  },
+  {
+    "question": "The FDA granted a priority review for a Kite product. Which product was it, which company develops it, which company owns that developer, and what market impact (IIS) was associated with that news?",
+    "entities": [
+      "Kite Pharma",
+      "FDA"
+    ],
+    "event_types": [
+      "RegulatoryReview"
+    ],
+    "triples": [
+      [
+        "News_N15",
+        "reports",
+        "Event_N15"
+      ],
+      [
+        "Event_N15",
+        "type",
+        "RegulatoryReview"
+      ],
+      [
+        "Event_N15",
+        "hasMarketImpact.iisScore",
+        "-2"
+      ],
+      [
+        "Event_N15",
+        "involves",
+        "Gilead Sciences"
+      ],
+      [
+        "Event_N15",
+        "involves",
+        "Kite Pharma"
+      ],
+      [
+        "Event_N15",
+        "relatesTo",
+        "KTE-X19"
+      ],
+      [
+        "Event_N15",
+        "decidedBy",
+        "FDA"
+      ],
+      [
+        "Kite Pharma",
+        "develops",
+        "KTE-X19"
+      ],
+      [
+        "Kite Pharma",
+        "subsidiaryOf",
+        "Gilead Sciences"
+      ],
+      [
+        "Impact_N15",
+        "impactOn",
+        "Gilead Sciences"
+      ]
+    ],
+    "news": [
+      {
+        "id": "N15",
+        "date": "2020-02-10",
+        "headline": "U.S. FDA Grants Priority Review For Kite's KTE-X19 Biologics License Application In Relapsed Or Refractory Mantle Cell Lymphoma; NOTE: Kite Is A Gilead Co."
+      }
+    ],
+    "answer": "The FDA granted a priority review for Kite’s **KTE‑X19** biologics license application. The product is **developed by Kite Pharma**, which is a **subsidiary of Gilead Sciences**. The news was associated with a negative market impact, with an IIS score of **‑2**【N15】.",
+    "cited": [
+      "N15"
+    ]
+  }
+]

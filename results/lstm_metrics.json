@@ -1,0 +1,179 @@
+{
+  "test": {
+    "accuracy": 0.3746933942315825,
+    "macro_precision": 0.15866845850065592,
+    "macro_recall": 0.1615072180349349,
+    "macro_f1": 0.15739735063985635,
+    "labels": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "confusion_matrix": [
+      [
+        43,
+        49,
+        108,
+        216,
+        70,
+        24,
+        32
+      ],
+      [
+        15,
+        25,
+        53,
+        203,
+        65,
+        14,
+        33
+      ],
+      [
+        77,
+        68,
+        188,
+        738,
+        209,
+        63,
+        78
+      ],
+      [
+        277,
+        274,
+        953,
+        3894,
+        1068,
+        350,
+        436
+      ],
+      [
+        69,
+        54,
+        189,
+        671,
+        214,
+        65,
+        111
+      ],
+      [
+        33,
+        23,
+        63,
+        202,
+        85,
+        33,
+        48
+      ],
+      [
+        12,
+        21,
+        54,
+        151,
+        49,
+        20,
+        33
+      ]
+    ]
+  },
+  "llm_sample": {
+    "accuracy": 0.378,
+    "macro_precision": 0.16469453849930282,
+    "macro_recall": 0.17167148578619698,
+    "macro_f1": 0.16295217363630607,
+    "labels": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        2,
+        4,
+        6,
+        3,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        7,
+        3,
+        1,
+        2
+      ],
+      [
+        6,
+        2,
+        7,
+        23,
+        10,
+        2,
+        1
+      ],
+      [
+        14,
+        13,
+        45,
+        164,
+        47,
+        17,
+        19
+      ],
+      [
+        2,
+        2,
+        8,
+        30,
+        12,
+        5,
+        5
+      ],
+      [
+        3,
+        3,
+        1,
+        6,
+        2,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        7,
+        1,
+        0,
+        1
+      ]
+    ]
+  },
+  "settings": {
+    "vocab_size": 7738,
+    "max_len": 32,
+    "min_freq": 2,
+    "seed": 42,
+    "embedding": "trained from scratch, dim 100",
+    "lstm": "1 layer, bidirectional, hidden 128 per direction",
+    "classification": "final hidden states of both directions -> dropout -> linear",
+    "dropout": 0.3,
+    "batch_size": 64,
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss": "cross-entropy with balanced class weights",
+    "selected_epoch": 12,
+    "best_val_macro_f1": 0.16716046417294858
+  }
+}

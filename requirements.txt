@@ -12,3 +12,5 @@ playwright
 contractions
 sentence-transformers
 faiss-cpu
+rdflib
+matplotlib

@@ -1,0 +1,264 @@
+{
+  "rag": {
+    "accuracy": 0.398,
+    "macro_precision": 0.12899442385649912,
+    "macro_recall": 0.1412219235161479,
+    "macro_f1": 0.13031765271025356,
+    "labels": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        4,
+        2,
+        10,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        5,
+        9,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        4,
+        25,
+        16,
+        1,
+        0
+      ],
+      [
+        1,
+        29,
+        31,
+        177,
+        74,
+        7,
+        0
+      ],
+      [
+        0,
+        5,
+        9,
+        34,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        11,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        6,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "llm_same_rows": {
+    "accuracy": 0.344,
+    "macro_precision": 0.15543801402410562,
+    "macro_recall": 0.18088457369143554,
+    "macro_f1": 0.15043194900337759,
+    "labels": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        5,
+        4,
+        7,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        6,
+        1,
+        7,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        17,
+        20,
+        1,
+        0
+      ],
+      [
+        1,
+        35,
+        31,
+        137,
+        105,
+        10,
+        0
+      ],
+      [
+        0,
+        4,
+        12,
+        26,
+        21,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        8,
+        4,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        4,
+        0,
+        0
+      ]
+    ]
+  },
+  "rag_same_rows": {
+    "accuracy": 0.398,
+    "macro_precision": 0.12899442385649912,
+    "macro_recall": 0.1412219235161479,
+    "macro_f1": 0.13031765271025356,
+    "labels": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        4,
+        2,
+        10,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        5,
+        9,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        4,
+        25,
+        16,
+        1,
+        0
+      ],
+      [
+        1,
+        29,
+        31,
+        177,
+        74,
+        7,
+        0
+      ],
+      [
+        0,
+        5,
+        9,
+        34,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        11,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        6,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "counts": {
+    "evaluated_rows": 500,
+    "valid_predictions": 500,
+    "failed_predictions": 0,
+    "fallback_rows": 0,
+    "mean_retrieved": 5.0
+  },
+  "settings": {
+    "llm": "gpt-oss",
+    "temperature": 0,
+    "max_attempts": 3,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "vector_store": "FAISS IndexFlatIP (exact cosine search)",
+    "corpus": "all top-10-company headlines (train + validation + test)",
+    "chunking": "none: each headline is one document (headlines are short)",
+    "k": 5,
+    "min_similarity": 0.3,
+    "filters": "published strictly before the target date; target and duplicate texts removed",
+    "ranking": "cosine similarity, highest first",
+    "fallback": "no qualifying headline -> LLM-only prompt, row marked fallback",
+    "labels_shown_to_llm": false
+  }
+}

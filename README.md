@@ -82,7 +82,7 @@ brew update
 brew upgrade
 brew cleanup
 
-#Nautilus check
+#Nautilus check; CREATE AND RETRIEVE API KEY FROM HERE
 #https://nrp.ai/llmtoken/
 
 read -rs 'NRP_KEY?Paste your NRP LLM API key: '
@@ -104,3 +104,19 @@ curl -sS --max-time 120 \
     ],
     "temperature": 0
   }'
+
+
+#commands to store the key into a private file
+
+read -rs 'K?Nautilus API key: ' && print "export NRP_KEY='$K'" > ~/.nrp_env && chmod 600 ~/.nrp_env && unset K && echo saved
+
+
+
+# asks for the key, then creates kg/picks.csv
+./kg/run_create_picks.sh     
+
+# no key needed; reads kg/picks.csv
+python -m kg.select_articles     
+
+  # my original 16
+python -m kg.select_articles --picks kg/picks_manual.csv 

@@ -2,7 +2,7 @@
 __pycache__/
 datasets/
 news_datasets/
-results/
+
 news_datasets.zip
 
 *.pyc

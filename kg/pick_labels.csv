@@ -1,0 +1,92 @@
+date,headline,fact,event,companies,products
+2015-01-15,Kite CEO Says Learning from Gilead's Pricing Playbook for their Own Experimental Cancer Treatment -Reuters,False,other,"[""Kite Pharma"", ""Gilead""]",[]
+2017-03-06,RBC Hints At Potential M&A For Kite Pharma,False,other,"[""RBC"", ""Kite Pharma""]",[]
+2017-08-28,Adam Feuerstein Tweets: $GILD should be more worried about $NVS undercutting CAR-T pricing than any NIH-loving ninny.,False,other,"[""Gilead"", ""Novartis""]","[""CAR\u2011T""]"
+2017-08-28,Gilead Seeks Diversification Into Immuno-oncology Space With $11.9 Billion Kite Pharma Acquisition,True,acquisition,"[""Gilead"", ""Kite Pharma""]",[]
+2017-08-28,"Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share",True,acquisition,"[""Gilead"", ""Kite Pharma""]",[]
+2017-08-28,Gilead to Acquire Kite Pharma for $180/Share According to Dow Jones,True,acquisition,"[""Gilead"", ""Kite Pharma""]",[]
+2017-08-28,Gilead to Buy Kite Pharma for ~$11B in Cash -DJ,True,acquisition,"[""Gilead"", ""Kite Pharma""]",[]
+2017-08-28,Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma,True,acquisition,"[""Gilead"", ""Kite Pharma"", ""Juno Therapeutics""]",[]
+2017-08-28,Mid-Morning Market Update: Markets Mostly Higher; Gilead Sciences To Buy Kite Pharma,True,acquisition,"[""Gilead Sciences"", ""Kite Pharma""]",[]
+2017-08-29,Analysts Weigh In On Gilead-Kite Pharma Deal,False,other,"[""Gilead"", ""Kite Pharma""]",[]
+2017-08-29,"Wall Street's M&A Chatter From August 28: Gilead-Kite Pharma, Enzymotec-Frutarom, MaxPoint-Valassis",False,other,"[""Gilead"", ""Kite Pharma"", ""Enzymotec"", ""Frutarom"", ""MaxPoint"", ""Valassis""]",[]
+2017-08-31,Gilead Gets An Upgrade Amid 'Game-Changing' Kite Deal,True,other,"[""Gilead"", ""Kite Pharma""]",[]
+2017-08-31,Street Puts Stamp Of Approval On Gilead's Kite Pharma Takeover,False,other,"[""Gilead"", ""Kite Pharma""]",[]
+2017-09-26,"Gilead, Kite Pharma Report Expiration Of HSR Waiting Period",True,regulatory,"[""Gilead"", ""Kite Pharma""]",[]
+2017-10-18,Gilead Subsidiary Kite Announces FDA Approval For Yescarta,True,approval,"[""Gilead"", ""Kite Pharma"", ""FDA""]","[""Yescarta""]"
+2017-10-19,Gilead Volatile After Kite Pharma's Yescarta Gets FDA Approval,True,approval,"[""Gilead"", ""Kite Pharma"", ""FDA""]","[""Yescarta""]"
+2017-10-19,"Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug",True,approval,"[""Gilead"", ""FDA""]","[""Yescarta""]"
+2017-10-23,Alpine Immune Sciences and Kite Extend Research Term of Collaboration for CAR-T and TCRs,True,partnership,"[""Alpine Immune Sciences"", ""Kite Pharma""]","[""CAR\u2011T"", ""TCRs""]"
+2017-12-07,Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M,True,acquisition,"[""Gilead Sciences"", ""Kite Pharma"", ""Cell Design Labs""]",[]
+2017-12-12,Kite Announces Data from ZUMA-3 Study of KTE-C19 in Adult Patients with Relapsed or Refractory ALL at #ASH2017,True,trial,"[""Kite Pharma""]","[""KTE\u2011C19""]"
+2018-01-18,"Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma",True,partnership,"[""Gilead"", ""Kite Pharma"", ""Pfizer""]","[""Yescarta"", ""Utomilumab""]"
+2018-02-22,"Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments",True,partnership,"[""Gilead"", ""Kite"", ""Sangamo Therapeutics""]",[]
+2018-03-29,BioSci Specialty Report On The Novel Cancer Treatment CAR-TCR,False,other,"[""BioSci Specialty""]","[""CAR-TCR""]"
+2018-04-05,Patients receiving FDA-approved CAR-T therapies face potentially prohibitive co-payments,False,other,"[""FDA""]","[""CAR-T therapies""]"
+2018-04-16,Gilead: Yescarta Faces Unforeseen Hurdles,False,other,"[""Gilead""]","[""Yescarta""]"
+2018-04-18,"Gilead Subsidiary Kite Acquires Certain Facilities From Astellas, No Terms Disclosed",True,acquisition,"[""Gilead"", ""Kite"", ""Astellas""]",[]
+2018-04-20,Watching Gilead Shares As Traders Circulating Earlier STAT News Article 'NIH is sued for plans to award license for CAR-T therapy to Gilead',False,other,"[""Gilead"", ""NIH""]","[""CAR-T therapy""]"
+2018-04-23,Gilead: Will Medicare Boost Yescarta Sales?,False,other,"[""Gilead"", ""Medicare""]","[""Yescarta""]"
+2018-04-27,Celyad up 20% on encouraging data on CAR-T candidate CYAD-01,True,trial,"[""Celyad""]","[""CYAD-01""]"
+2018-05-15,"Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline",True,partnership,"[""Gilead"", ""Kite Pharma"", ""National Cancer Institute""]",[]
+2018-05-15,Kite Pharma continues buildout for cell therapy manufacture,False,other,"[""Kite Pharma""]",[]
+2018-05-16,Bellicum Pharmaceuticals: Will This CAR-TCR Innovator Deliver Robust Profits?,False,other,"[""Bellicum Pharmaceuticals""]","[""CAR-TCR""]"
+2018-05-16,"Your Daily Pharma Scoop: Biohaven Updates, MEIP Offering, Kite European Expansions",False,other,"[""Biohaven"", ""Kite""]","[""MEIP""]"
+2018-05-21,Cellectis: Will Focus On Universal CAR-T Payoff?,False,other,"[""Cellectis""]","[""universal CAR-T""]"
+2018-05-30,The Kite Killer - TapImmune And Marker Merger Challenges Gilead,True,acquisition,"[""TapImmune"", ""Marker"", ""Gilead""]",[]
+2018-06-04,Gilead's Kite Reports Initial Results From Phase 1 Study Of T-Cell Receptor Cell Therapy In HPV-16-Positive Solid Tumors: NCI Study Shows Investigational Therapy Induces Response In Patients with Epithelial Cancers,True,trial,"[""Gilead"", ""Kite"", ""National Cancer Institute""]","[""T-Cell Receptor Cell Therapy""]"
+2018-06-04,Gilead's Kite Rports ZUMA-1 Data Suggest Patient Response To Yescarta At 3 Months Could Be Predictive Of Longer-Term Response In refractory B-Cell Lymphoma,True,trial,"[""Gilead"", ""Kite""]","[""Yescarta"", ""ZUMA-1""]"
+2018-06-18,"Novartis Announces Positive Data on CAR-T Therapy, Kymriah",True,trial,"[""Novartis""]","[""Kymriah""]"
+2018-06-29,"EU Recommends Approval Of Novartis Kymriah, Recommends Approval Of Utlragenyx Drug For Treatment Of Sly Syndrome, Recommends Approval Of Yescarta",True,regulatory,"[""Novartis"", ""EU""]","[""Kymriah"", ""Utlragenyx"", ""Yescarta""]"
+2018-06-29,"Rival Novartis, Gilead CAR-T therapies win CHMP recommendations",True,regulatory,"[""Novartis"", ""Gilead""]",[]
+2018-07-19,Gilead Reports Kite Pharma And Gadeta Entered Strategic Collaboration To Develop Novel Gamma Delta TCR Therapies In Various Cancers,True,partnership,"[""Gilead"", ""Kite Pharma"", ""Gadeta""]","[""Gamma Delta TCR therapies""]"
+2018-07-19,"Gilead's Kite, Gadeta Report Strategic Partnership to Advance Gamma Delta T Cell Receptor Technology for Solid Tumors",True,partnership,"[""Gilead"", ""Kite Pharma"", ""Gadeta""]","[""Gamma Delta T Cell Receptor technology""]"
+2018-07-20,Mustang Bio: A Differentiated CAR-T Innovator With Multiple Unlocking Catalysts,False,other,"[""Mustang Bio""]","[""CAR\u2011T""]"
+2018-08-14,One Year Later: Lessons Learned In CAR-T,False,other,[],"[""CAR\u2011T""]"
+2018-08-27,Gilead's Yescarta Resceives European Marketing Authorization,True,approval,"[""Gilead""]","[""Yescarta""]"
+2018-08-27,Novartis' CAR-T Therapy Kymriah Gets Approval in Europe,True,approval,"[""Novartis""]","[""Kymriah""]"
+2018-08-27,Yescarta receives marketing authorization in Europe for the treatment of relapsed or refractory DLBCL and PMBCL,True,approval,[],"[""Yescarta""]"
+2018-08-28,Gilead's CAR-T Therapy Yescarta Gets Approval in Europe,True,approval,"[""Gilead""]","[""Yescarta""]"
+2018-08-28,UK's NICE not on board with Gilead's Yescarta,True,regulatory,"[""NICE"", ""Gilead""]","[""Yescarta""]"
+2018-08-28,"Your Cancer Highlight: Novartis Gets Another CAR-T Approval, But Manufacturing Is A Drag",True,approval,"[""Novartis""]","[""CAR\u2011T""]"
+2018-08-29,"Biotech Stock Roundup: GILD Gets EC Nod for Yescarta, AMGN Submits Kyprolis sNDA",True,approval,"[""Gilead"", ""Amgen""]","[""Yescarta"", ""Kyprolis""]"
+2018-10-02,"Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Collaboration o Develop Technology For The Potential Discovery Of Neoantigen-Reactive T Cell Receptors (TCRs) Cancer Treatment; HiFiBio Will Receive $10M Upfront Payment",True,partnership,"[""Gilead"", ""Kite Pharma"", ""HiFiBiO""]","[""Neoantigen\u2011Reactive T Cell Receptors""]"
+2018-10-02,Kite Pharma teams up with HiFiBiO to develop T cell receptors for cancer,True,partnership,"[""Kite Pharma"", ""HiFiBiO""]","[""T cell receptors""]"
+2018-10-05,England's NHS to offer Gilead's Yescarta through Cancer Drugs Fund,True,regulatory,"[""NHS"", ""Gilead""]","[""Yescarta""]"
+2018-10-18,Marker Therapeutics: A Safer And Potentially More Effective CAR-T Alternative,False,other,"[""Marker Therapeutics""]","[""CAR\u2011T""]"
+2018-11-05,CAR-T Cell Therapy: Will First To Market Mean First To Disappoint?,False,other,[],"[""CAR\u2011T Cell Therapy""]"
+2018-11-23,CAR-T Cells In The Real World,False,other,[],"[""CAR\u2011T Cells""]"
+2018-12-03,Kite Announces Encouraging Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018,True,trial,"[""Kite Pharma""]","[""KTE\u2011X19""]"
+2018-12-04,Gilead CAR-T therapy shows sustained benefit in treatment-resistant ALL patients,True,trial,"[""Gilead""]","[""CAR\u2011T therapy""]"
+2018-12-04,Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018,True,trial,"[""Gilead"", ""Kite Pharma""]","[""KTE\u2011X19""]"
+2018-12-06,Gilead Sciences Gets A Much Needed Confirmation Boost For Yescarta,False,other,"[""Gilead Sciences""]","[""Yescarta""]"
+2019-02-06,Gilead's Kite Failure Shows Dangers of Speculation Even at the Top Tier,False,other,"[""Gilead"", ""Kite Pharma""]",[]
+2019-02-15,"Centers For Medicaid, Medicare Has Proposed Coverage With Evidence Development For CAR-T Therapy, Decision Would Provide Nationwide Consistency In CMS Coverage",True,regulatory,"[""Centers For Medicaid and Medicare""]","[""CAR\u2011T therapy""]"
+2019-02-19,Gilead Reports Received Approval In Canada For YESCARTA CAR T Therapy For Adults With Relapsed or Refractory Large B-cell Lymphoma After Two or More Lines of Systemic Therapy,True,approval,"[""Gilead""]","[""Yescarta""]"
+2019-04-22,Re-engineered CAR-T eliminates dangerous side effect in lymphoma study,True,trial,[],"[""CAR\u2011T""]"
+2019-04-24,"Gilead Reports Its Kite Pharma Co. Planning New Facility In Frederick County On 20-Acre Site, Maryland To Produce Cell Therapies For People With Cancer",True,other,"[""Gilead"", ""Kite Pharma""]","[""cell therapies""]"
+2019-05-03,Gilead advancing U.S. application for Kite cell therapy for mantle cell lymphoma,True,filing,"[""Gilead"", ""Kite""]","[""cell therapy""]"
+2019-05-24,"Alpine Immune Sciences 8-K Shows Gilead's Kite Pharma Provided Co. Notice Of Termination Of License, Research Deal",True,filing,"[""Alpine Immune Sciences"", ""Gilead"", ""Kite Pharma""]",[]
+2019-05-24,Kite exits research collaboration with Alpine,True,partnership,"[""Kite"", ""Alpine""]",[]
+2019-05-31,Gilead's Kite Reports Clinical Collaboration With Humanigen To Evaluate Investigational Combination of Yescarta® with Lenzilumab in Relapsed/Refractory Diffuse Large B-Cell Lymphoma,True,partnership,"[""Gilead"", ""Kite"", ""Humanigen""]","[""Yescarta"", ""Lenzilumab""]"
+2019-05-31,Kite and Humanigen Announce Clinical Collaboration to Evaluate Investigational Combination of ...,True,partnership,"[""Kite"", ""Humanigen""]","[""Yescarta"", ""Lenzilumab""]"
+2019-06-03,"Gilead Sciences shares are trading higher after Kite, a Gilead company, announced positive data from the ZUMA-1 trial of Yescarta.",True,trial,"[""Gilead Sciences"", ""Kite""]","[""Yescarta""]"
+2019-06-03,Gilead's CAR T KTE-X19 shows positive action in early-stage ALL study,True,trial,"[""Gilead""]","[""KTE\u2011X19""]"
+2019-06-03,"Gilead's Kite Highlights New Yescarta Data From ZUMA-1, Showed 'High Rates of Durable Response and Overall Survival Regardless of Age at Two Years Post-Treatment'",True,trial,"[""Gilead"", ""Kite""]","[""Yescarta"", ""ZUMA\u20111""]"
+2019-06-11,Gilead Hopes To Continue Sales Expansion Of Yescarta - Results From KTE-X19 Step In The Right Direction,False,other,"[""Gilead""]","[""Yescarta"", ""KTE\u2011X19""]"
+2019-06-25,Ziopharm: Awakening The Sleeping Beauty CAR-T,False,other,"[""Ziopharm""]","[""CAR\u2011T""]"
+2019-07-12,New CEO at Kite,True,other,"[""Kite""]",[]
+2019-07-22,STAT News Article Highlights CAR-T Therapy Innovations,False,other,[],"[""CAR\u2011T therapy""]"
+2019-10-07,Gilead's Yescarta gets thumbs up in Scotland,True,approval,"[""Gilead""]","[""Yescarta""]"
+2019-10-25,"UPDATE: Raymond James Maintains Strong Buy On Gilead, Lowers Target To $81 Notes 'our investment thesis is admittedly drifting'; Doesn't 'think Biktarvy + PrEP + Yescarta are enough anymore to drive growth in the face of continued pressure on HCV'",False,other,"[""Gilead"", ""Raymond James""]","[""Biktarvy"", ""PrEP"", ""Yescarta""]"
+2019-12-09,Gildead's Kite Presents Findings From Real-World Use Of Yescarta Study,True,other,"[""Gilead"", ""Kite""]","[""Yescarta""]"
+2019-12-09,Gilead's Kite Presents Results From Pivotal ZUMA-2 Trial In Relapsed Or Refractory Mantle Cell Lymphoma; Results Showed 93 Percent of Patients Treated With Investigational KTE-X19 Achieved Response,True,trial,"[""Gilead"", ""Kite""]","[""KTE\u2011X19""]"
+2019-12-11,Gilead's Kite And Kiniksa Pharmaceuticals Announce Clinical Collaboration Evaluating Investigational Combination Of Yescarta And Mavrilimumab In Relapsed Or Refractory Large B-Cell Lymphoma,True,partnership,"[""Gilead"", ""Kite"", ""Kiniksa""]","[""Yescarta"", ""Mavrilimumab""]"
+2019-12-11,Kiniksa Pharma up 7% premarket on Kite collaboration,False,other,"[""Kiniksa"", ""Kite""]",[]
+2019-12-11,Kite Submits Biologics License Application to U.S. Food and Drug Administration for Company's Second CAR T Cell Therapy,True,filing,"[""Kite""]",[]
+2020-02-10,U.S. FDA Grants Priority Review For Kite's KTE-X19 Biologics License Application In Relapsed Or Refractory Mantle Cell Lymphoma; NOTE: Kite Is A Gilead Co.,True,regulatory,"[""FDA"", ""Kite"", ""Gilead""]","[""KTE\u2011X19""]"
+2020-04-21,"Gilead, Kite And oNKo-innate Announce Research Collaboration To Discover Cancer Immunotherapies Focused On Natural Killer (NK) Cells",True,partnership,"[""Gilead"", ""Kite"", ""oNKo\u2011innate""]",[]
+2020-05-06,"EXUMA Biotech Is 'Revolutionizing CAR-T Therapy,' Increasing Patient Access, CEO Says",False,other,"[""EXUMA""]","[""CAR\u2011T Therapy""]"
+2020-05-06,"Gilead Says Possibility That Co May Experience Delays With NDA for Filgotinib for Treatment of RA Filed With FDA and With NDA, MAA for Kte-x19 for Treatment of Relapsed or Refractory Mantle Cell Lymphoma",False,other,"[""Gilead""]","[""Filgotinib"", ""KTE\u2011X19""]"
+2020-05-13,"Gilead, Co.'s Kite Pharma Highlight Acceptance Of 9 Abstracts During ASCO 2020",True,other,"[""Gilead"", ""Kite""]",[]
+2020-05-29,"Gilead's Kite Pharma Reports Yescarta Data Showing Response Rates In Relapsed, Refractory Indolent Non-Hodgkin Lymphoma To Be Presented At ASCO",True,other,"[""Gilead"", ""Kite""]","[""Yescarta""]"

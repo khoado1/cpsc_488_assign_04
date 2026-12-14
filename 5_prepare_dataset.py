@@ -1,54 +1,14 @@
-
 from pathlib import Path
+
 import pandas as pd
+
+import news_data
 import utils
 
-def load_dataset(filePath: Path) -> pd.DataFrame:
-    """
-    Load the file dataset
-
-    Args:
-        filePath (Path): Path to the dataset file.
-
-    Returns:
-        pd.DataFrame: Loaded dataset as a pandas DataFrame.
-    """
-    if not filePath.is_file():
-        raise ValueError(f"File not found: {filePath}")
-
-    try:
-        df = pd.read_csv(filePath)
-    except (OSError, pd.errors.ParserError, pd.errors.EmptyDataError) as e:
-        raise ValueError(f"Cannot read the file: {filePath}. Error: {e}")
-    return df
-
-
-def expand_headlines(news_df: pd.DataFrame) -> pd.DataFrame:
-    """
-    Expand the headlines in the dataset.
-
-    Args:
-        news_df (pd.DataFrame): The input dataset containing news headlines.
-
-    Returns:
-        pd.DataFrame: The dataset with expanded headlines.
-    """
-    processed_df = news_df[["date", "symbol", "headline"]].dropna().copy()
-    processed_df["date"] = pd.to_datetime(processed_df["date"])
-
-    # Reverse the company-day grouping performed by join_unique in 0_Data_Prep.py.
-    processed_df["headline"] = processed_df["headline"].str.split(" || ", regex=False)
-    processed_df = processed_df.explode("headline", ignore_index=True)
-    processed_df["headline"] = processed_df["headline"].str.strip()
-    processed_df = processed_df.loc[processed_df["headline"].ne("")]
-    return processed_df.drop_duplicates(ignore_index=True)
 
 def select_top_companies(news_df: pd.DataFrame, top_n: int = 10) -> pd.DataFrame:
     """Keep headlines for the top_n symbols by individual headline count."""
-    if top_n < 1:
-        raise ValueError("top_n must be positive")
-
-    top_counts = news_df["symbol"].value_counts().head(top_n)
+    top_counts = news_data.top_companies(news_df, top_n)
     print("Headline counts by company:")
     print(top_counts.to_string())
     return news_df.loc[news_df["symbol"].isin(top_counts.index)].copy()
@@ -149,7 +109,7 @@ def save_datasets(
     train_df: pd.DataFrame,
     validation_df: pd.DataFrame,
     test_df: pd.DataFrame,
-    output_dir: Path
+    output_dir: Path,
 ) -> None:
 
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -160,10 +120,10 @@ def save_datasets(
 
 def main() -> int:
     data_dir = utils.path_dataset()
-    news_df = load_dataset(data_dir / "news.csv")
-    impact_df = load_dataset(data_dir / "historical_impacts_values.csv")
+    news_df = news_data.load_dataset(data_dir / "news.csv")
+    impact_df = news_data.load_dataset(data_dir / "historical_impacts_values.csv")
 
-    processed_news_df = expand_headlines(news_df)
+    processed_news_df = news_data.expand_headlines(news_df)
     top_companies_df = select_top_companies(processed_news_df)
     matched_impact_df = match_impacts(top_companies_df, impact_df)
 

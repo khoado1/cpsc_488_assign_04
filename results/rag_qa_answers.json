@@ -1,0 +1,121 @@
+[
+  {
+    "question": "Which company develops KTE-X19?",
+    "news": [
+      {
+        "id": "N11",
+        "date": "2018-12-04",
+        "headline": "Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018",
+        "IIS": 1,
+        "similarity": 0.453
+      },
+      {
+        "id": "N15",
+        "date": "2020-02-10",
+        "headline": "U.S. FDA Grants Priority Review For Kite's KTE-X19 Biologics License Application In Relapsed Or Refractory Mantle Cell Lymphoma; NOTE: Kite Is A Gilead Co.",
+        "IIS": -2,
+        "similarity": 0.39
+      },
+      {
+        "id": "N05",
+        "date": "2017-12-07",
+        "headline": "Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M",
+        "IIS": 0,
+        "similarity": 0.355
+      }
+    ],
+    "answer": "KTE‑X19 is being developed by Kite, the cell‑therapy subsidiary of Gilead Sciences【N11】【N15】.",
+    "cited": [
+      "N11",
+      "N15"
+    ]
+  },
+  {
+    "question": "Which companies did Kite Pharma partner with to test combinations with Yescarta, and when?",
+    "news": [
+      {
+        "id": "N03",
+        "date": "2017-10-18",
+        "headline": "Gilead Subsidiary Kite Announces FDA Approval For Yescarta",
+        "IIS": 0,
+        "similarity": 0.724
+      },
+      {
+        "id": "N04",
+        "date": "2017-10-19",
+        "headline": "Gilead Volatile After Kite Pharma's Yescarta Gets FDA Approval",
+        "IIS": 0,
+        "similarity": 0.631
+      },
+      {
+        "id": "N05",
+        "date": "2017-12-07",
+        "headline": "Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M",
+        "IIS": 0,
+        "similarity": 0.506
+      },
+      {
+        "id": "N13",
+        "date": "2019-05-31",
+        "headline": "Gilead's Kite Reports Clinical Collaboration With Humanigen To Evaluate Investigational Combination of Yescarta® with Lenzilumab in Relapsed/Refractory Diffuse Large B-Cell Lymphoma",
+        "IIS": 0,
+        "similarity": 0.493
+      },
+      {
+        "id": "N09",
+        "date": "2018-05-15",
+        "headline": "Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline",
+        "IIS": 0,
+        "similarity": 0.492
+      }
+    ],
+    "answer": "Kite Pharma announced a clinical collaboration with **Humanigen** to evaluate a combination of Yescarta® and Humanigen’s drug Lenzilumab for relapsed/refractory diffuse large B‑cell lymphoma on **May 31 2019**【N13】. No other company partnerships for Yescarta combination testing are mentioned in the provided context.",
+    "cited": [
+      "N13"
+    ]
+  },
+  {
+    "question": "The FDA granted a priority review for a Kite product. Which product was it, which company develops it, which company owns that developer, and what market impact (IIS) was associated with that news?",
+    "news": [
+      {
+        "id": "N03",
+        "date": "2017-10-18",
+        "headline": "Gilead Subsidiary Kite Announces FDA Approval For Yescarta",
+        "IIS": 0,
+        "similarity": 0.524
+      },
+      {
+        "id": "N15",
+        "date": "2020-02-10",
+        "headline": "U.S. FDA Grants Priority Review For Kite's KTE-X19 Biologics License Application In Relapsed Or Refractory Mantle Cell Lymphoma; NOTE: Kite Is A Gilead Co.",
+        "IIS": -2,
+        "similarity": 0.506
+      },
+      {
+        "id": "N05",
+        "date": "2017-12-07",
+        "headline": "Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M",
+        "IIS": 0,
+        "similarity": 0.504
+      },
+      {
+        "id": "N04",
+        "date": "2017-10-19",
+        "headline": "Gilead Volatile After Kite Pharma's Yescarta Gets FDA Approval",
+        "IIS": 0,
+        "similarity": 0.441
+      },
+      {
+        "id": "N01",
+        "date": "2017-08-28",
+        "headline": "Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma",
+        "IIS": 3,
+        "similarity": 0.427
+      }
+    ],
+    "answer": "The FDA granted priority review to **KTE‑X19**, a biologics‑license‑application from **Kite (Kite Pharma)**, which is a **Gilead Sciences** subsidiary. The news was reported with an IIS market impact of **‑2**【N15】.",
+    "cited": [
+      "N15"
+    ]
+  }
+]
